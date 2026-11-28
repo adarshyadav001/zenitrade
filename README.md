@@ -1,6 +1,6 @@
 # Zenitrade
 
-Zenitrade is a full-stack Indian-market **paper trading** project for the HCLTech workshop. It has persistent email/password accounts, a virtual wallet, 30 seeded Indian stocks, portfolio P&L, a ₹20 flat brokerage charge, technical/fundamental views, watchlist/IPO placeholders, and a responsive Angular interface.
+Zenitrade is a full-stack Indian-market **paper trading** project for the HCLTech workshop. It has persistent email/password accounts, a virtual wallet, 50 seeded Indian stocks, portfolio P&L, a ₹20 flat brokerage charge, technical/fundamental views, watchlist/IPO placeholders, and a responsive Angular interface.
 
 > Demo only: deposits, withdrawals, and trades are simulated. No real money, payment, brokerage, or investment advice is provided.
 
